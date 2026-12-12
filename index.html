@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>CineRoza</title>
+</head>
+
+<body>
+    <nav id="navbar">
+          
+            <h1>CineRoza</h1>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#heroSection">Home</a></li>
+            <li><a href="#moviesSection">Discover</a></li>
+            <li><a href="#watchListSection">Watchlist</a></li>
+        </ul>
+
+          <i class="fa-solid fa-bars menu-icon" id="mobilemenu"></i>
+    </nav>
+    <main>
+        <!-- HERO SECTION -->
+        <div class="hero-section" id="heroSection">
+            <div class="hero-content">
+                <p>Discover the Magic of Cinema</p>
+                <h1>The Place where your favourite story finds you</h1>
+                <p>Browse by genere,save what you like and watch when you're ready</p>
+
+                <div class="buttons">
+                    <a class="discover-btn" href="#moviesSection">Discover Movies</a>
+                    <a class="watchlist-btn" href="#watchListSection">Check WatchList</a>
+                </div>
+            </div>
+            <img src="hero-sec-bg.webp" alt="" />
+        </div>
+        <!-- HERO SECTION -->
+
+        <!-- MOVIES SECTION -->
+        <h1 class="discover-heading">Discover Movies</h1>
+
+        <div class="search-box">
+            <input type="text" name="search" id="movieInput" placeholder="Discover Movies" autocomplete="off" />
+        </div>
+
+        <div class="movies-section" id="moviesSection"></div>
+
+         <h1 class="watchlist-heading">Your Watch List</h1>
+        <div id="watchListSection" class="watchlist-section">
+        </div>
+          <div id="detailsContainer"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
